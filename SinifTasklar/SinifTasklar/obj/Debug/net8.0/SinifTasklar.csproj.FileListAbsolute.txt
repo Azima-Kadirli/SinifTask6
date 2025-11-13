@@ -1,0 +1,14 @@
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\bin\Debug\net8.0\SinifTasklar.exe
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\bin\Debug\net8.0\SinifTasklar.deps.json
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\bin\Debug\net8.0\SinifTasklar.runtimeconfig.json
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\bin\Debug\net8.0\SinifTasklar.dll
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\bin\Debug\net8.0\SinifTasklar.pdb
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.AssemblyInfo.cs
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.dll
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\refint\SinifTasklar.dll
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.pdb
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\SinifTasklar.genruntimeconfig.cache
+C:\Users\student\Desktop\Delegate\SinifTasklar\SinifTasklar\obj\Debug\net8.0\ref\SinifTasklar.dll
